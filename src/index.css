@@ -1,0 +1,28 @@
+/* * {
+  transition: background-color 0.3s ease, color 0.3s ease;
+} */
+
+:root {
+  --primary: #3b82f6;
+  --danger: #ef4444;
+
+  --bg: #ffffff;
+  --text: #111827;
+}
+
+.dark {
+  --primary: #60a5fa;
+  --danger: #f87171;
+
+  --bg: #0f172a;
+  --text: #f9fafb;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.card {
+  background: var(--card);
+}
